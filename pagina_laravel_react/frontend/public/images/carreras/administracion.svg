@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t">
+  <title id="t">Administración de Empresas</title>
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#065f46"/>
+      <stop offset="1" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#fondo)"/>
+  <circle cx="560" cy="60" r="90" fill="#ffffff" opacity=".08"/>
+  <circle cx="70" cy="350" r="110" fill="#ffffff" opacity=".08"/>
+
+  <rect x="140" y="250" width="60" height="70" rx="6" fill="#ecfdf5"/>
+  <rect x="220" y="200" width="60" height="120" rx="6" fill="#d1fae5"/>
+  <rect x="300" y="150" width="60" height="170" rx="6" fill="#a7f3d0"/>
+  <rect x="380" y="100" width="60" height="220" rx="6" fill="#6ee7b7"/>
+  <polyline points="150,230 230,180 310,130 400,80" fill="none" stroke="#fbbf24" stroke-width="8"
+            stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="400,60 440,80 396,102" fill="#fbbf24"/>
+  <rect x="120" y="320" width="340" height="6" rx="3" fill="#ecfdf5"/>
+
+</svg>

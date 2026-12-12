@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t">
+  <title id="t">Logo del instituto</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d4ed8"/>
+      <stop offset="1" stop-color="#1e3a8a"/>
+    </linearGradient>
+  </defs>
+  <circle cx="120" cy="120" r="112" fill="url(#g)"/>
+  <circle cx="120" cy="120" r="100" fill="none" stroke="#fbbf24" stroke-width="4"/>
+  <!-- libro abierto -->
+  <path d="M60 96 C84 88 104 90 120 102 C136 90 156 88 180 96 L180 156 C156 148 136 150 120 162 C104 150 84 148 60 156 Z"
+        fill="#ffffff"/>
+  <path d="M120 102 L120 162" stroke="#1e3a8a" stroke-width="3"/>
+  <!-- estrella -->
+  <path d="M120 40 L127 58 L146 58 L131 69 L137 87 L120 76 L103 87 L109 69 L94 58 L113 58 Z"
+        fill="#fbbf24"/>
+  <text x="120" y="196" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"
+        font-size="30" font-weight="700" fill="#ffffff" letter-spacing="4">IST</text>
+</svg>
